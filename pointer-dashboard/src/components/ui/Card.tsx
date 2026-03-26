@@ -10,7 +10,7 @@ export function Card({ children, className, hover = false, padding = true, ...pr
   return (
     <div
       className={cn(
-        'rounded-card border border-p-border bg-p-surface',
+        'rounded-card border border-pointer-border bg-pointer-surface',
         padding && 'p-4',
         hover && [
           'transition-all duration-200 cursor-pointer',

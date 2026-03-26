@@ -25,14 +25,14 @@ export function ProgressBar({
 
   return (
     <div className={cn('flex items-center gap-2', className)}>
-      <div className={cn('flex-1 rounded-pill bg-p-border overflow-hidden', trackHeight[size])}>
+      <div className={cn('flex-1 rounded-pill bg-pointer-border overflow-hidden', trackHeight[size])}>
         <div
           className="h-full rounded-pill transition-all duration-500 ease-out"
           style={{ width: `${clamped}%`, backgroundColor: color }}
         />
       </div>
       {showLabel && (
-        <span className="text-xs text-p-secondary tabular-nums w-8 text-right">
+        <span className="text-xs text-pointer-secondary tabular-nums w-8 text-right">
           {clamped.toFixed(0)}%
         </span>
       )}

@@ -12,12 +12,12 @@ export function AIModelBadge({
   return (
     <span
       className={cn(
-        'inline-flex items-center gap-1.5 rounded-pill border border-p-border bg-p-elevated px-2 py-0.5',
+        'inline-flex items-center gap-1.5 rounded-pill border border-pointer-border bg-pointer-elevated px-2 py-0.5',
         className
       )}
     >
       <span className="h-1.5 w-1.5 rounded-full bg-green-500 animate-pulse" />
-      <span className="text-xs text-p-secondary">{model}</span>
+      <span className="text-xs text-pointer-secondary">{model}</span>
     </span>
   )
 }

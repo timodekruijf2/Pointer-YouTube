@@ -4,15 +4,10 @@ import { Toaster } from 'sonner'
 import { Providers } from './providers'
 import './globals.css'
 
+// Using Geist as primary font — swap to Inter woff2 when available
 const geistSans = localFont({
   src: '../../public/fonts/GeistVF.woff2',
-  variable: '--font-geist-sans',
-  weight: '100 900',
-})
-
-const geistMono = localFont({
-  src: '../../public/fonts/GeistMonoVF.woff2',
-  variable: '--font-geist-mono',
+  variable: '--font-inter',
   weight: '100 900',
 })
 
@@ -27,11 +22,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html
-      lang="nl"
-      className={`${geistSans.variable} ${geistMono.variable} dark`}
-    >
-      <body className="bg-p-bg text-p-primary antialiased">
+    <html lang="nl" className={`${geistSans.variable} dark`}>
+      <body className="bg-pointer-bg text-pointer-primary antialiased font-sans">
         <Providers>
           {children}
         </Providers>

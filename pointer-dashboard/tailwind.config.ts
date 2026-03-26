@@ -5,7 +5,7 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        p: {
+        pointer: {
           bg:        '#0a0a0a',
           surface:   '#141414',
           elevated:  '#1c1c1c',
@@ -22,8 +22,7 @@ const config: Config = {
         },
       },
       fontFamily: {
-        sans: ['var(--font-geist-sans)'],
-        mono: ['var(--font-geist-mono)'],
+        sans: ['var(--font-inter)'],
       },
       borderRadius: {
         card: '12px',

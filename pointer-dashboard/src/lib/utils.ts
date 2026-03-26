@@ -12,7 +12,7 @@ export function getScoreColor(score: number): string {
   return '#22c55e'
 }
 
-export function getScoreBg(score: number): string {
+export function getScoreBgColor(score: number): string {
   if (score <= 3) return 'rgba(239,68,68,0.12)'
   if (score <= 6) return 'rgba(249,115,22,0.12)'
   if (score <= 8) return 'rgba(234,179,8,0.12)'
@@ -43,6 +43,6 @@ export function formatDateNL(date: Date | string): string {
   })
 }
 
-export function truncate(str: string, len: number): string {
-  return str.length > len ? str.slice(0, len) + '…' : str
+export function truncate(str: string, length: number): string {
+  return str.length > length ? str.slice(0, length) + '…' : str
 }

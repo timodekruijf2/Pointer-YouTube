@@ -6,7 +6,7 @@ interface SkeletonProps {
 }
 
 const shimmerBase =
-  'animate-shimmer bg-gradient-to-r from-p-elevated via-p-btn to-p-elevated bg-[length:800px_100%]'
+  'animate-shimmer bg-gradient-to-r from-pointer-elevated via-pointer-btn to-pointer-elevated bg-[length:800px_100%]'
 
 export function Skeleton({ variant = 'text', className }: SkeletonProps) {
   if (variant === 'text') {
@@ -15,7 +15,7 @@ export function Skeleton({ variant = 'text', className }: SkeletonProps) {
 
   if (variant === 'card') {
     return (
-      <div className={cn('rounded-card border border-p-border bg-p-surface p-4 space-y-3', className)}>
+      <div className={cn('rounded-card border border-pointer-border bg-pointer-surface p-4 space-y-3', className)}>
         <div className={cn(shimmerBase, 'h-4 rounded w-2/3')} />
         <div className={cn(shimmerBase, 'h-3 rounded w-full')} />
         <div className={cn(shimmerBase, 'h-3 rounded w-4/5')} />

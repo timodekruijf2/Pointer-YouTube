@@ -13,9 +13,9 @@ const variantClasses: Record<NonNullable<PointerButtonProps['variant']>, string>
   primary:
     'bg-[#FF5362] text-white hover:brightness-110 border-transparent',
   secondary:
-    'bg-[#242424] text-p-primary hover:bg-[#2e2e2e] border-transparent',
+    'bg-[#242424] text-pointer-primary hover:bg-[#2e2e2e] border-transparent',
   ghost:
-    'bg-transparent text-p-primary hover:bg-p-surface border-transparent',
+    'bg-transparent text-pointer-primary hover:bg-pointer-surface border-transparent',
   danger:
     'bg-[rgba(239,68,68,0.10)] text-[#ef4444] hover:bg-[rgba(239,68,68,0.20)] border border-[rgba(239,68,68,0.30)]',
 }

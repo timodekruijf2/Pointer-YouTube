@@ -1,6 +1,6 @@
 'use client'
 import { motion } from 'framer-motion'
-import { getScoreColor, getScoreBg } from '@/lib/utils'
+import { getScoreColor, getScoreBgColor } from '@/lib/utils'
 
 interface ScoreBadgeProps {
   score: number
@@ -23,7 +23,7 @@ function getLabel(score: number): string {
 
 export function ScoreBadge({ score, size = 'md', showLabel = false }: ScoreBadgeProps) {
   const color = getScoreColor(score)
-  const bg = getScoreBg(score)
+  const bg = getScoreBgColor(score)
 
   return (
     <motion.span
