@@ -1,0 +1,14 @@
+# Dependencies
+pointer-dashboard/node_modules/
+pointer-dashboard/.next/
+
+# Env files
+pointer-dashboard/.env.local
+pointer-dashboard/.env*.local
+
+# Build outputs
+pointer-dashboard/out/
+
+# Misc
+.DS_Store
+*.pem
